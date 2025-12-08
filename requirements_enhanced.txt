@@ -1,0 +1,27 @@
+# Enhanced QR/DataMatrix & OCR Detection System
+# Requirements for Python 3.8+
+
+# Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Image Processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Code Detection Libraries
+pylibdmtx>=0.1.10
+pyzbar>=0.1.9
+
+# OCR Engine (GPU version)
+# For CPU-only, replace with: paddlepaddle
+paddlepaddle-gpu>=2.5.0
+paddleocr>=2.7.0
+
+# Note: PaddlePaddle GPU installation command:
+# pip install paddlepaddle-gpu -i https://www.paddlepaddle.org.cn/packages/stable/cu126/
+# 
+# For CPU version:
+# pip install paddlepaddle

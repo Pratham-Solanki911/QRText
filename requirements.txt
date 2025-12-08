@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pylibdmtx
+pyzbar
+opencv-python
+numpy
+
+paddleocr
+paddlepaddle-gpu
